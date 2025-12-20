@@ -30,7 +30,7 @@ export function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="https://secure.starnetx.pro/r/7B4t4a619Nq07516">
+              <Link href="#purchase">
                 <Button size="lg" className="bg-primary hover:bg-primary/90 text-lg px-8 cursor-pointer">
                   Buy Now
                 </Button>

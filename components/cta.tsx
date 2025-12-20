@@ -21,7 +21,7 @@ export function CTA() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-          <Button className="flex-1 bg-primary hover:bg-primary/90 whitespace-nowrap px-8 text-base">Buy Now</Button>
+          
           
         </div>
 

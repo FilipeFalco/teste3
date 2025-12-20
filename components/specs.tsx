@@ -55,14 +55,47 @@ export function Specs() {
         <p className="text-lg text-muted-foreground mb-12 text-center max-w-2xl text-balance">
           {"Get your SkyConnect Mini now and enjoy global connectivity anywhere."}
         </p>
-        <div className="mb-6 text-center">
-          <p className="text-5xl font-bold text-primary">$399.99</p>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl mb-8">
+          {/* Single Unit - $29 */}
+          <div className="flex flex-col items-center p-6 bg-card border-2 border-border rounded-xl hover:border-primary transition-all duration-300 hover:shadow-lg hover:shadow-primary/20">
+            <Image src="/images/1.png" alt="SkyConnect Mini - Single Unit" width={300} height={300} className="mb-6" />
+            <h3 className="text-2xl font-bold text-foreground mb-2">Single Unit</h3>
+            <p className="text-4xl font-bold text-primary mb-6">$29</p>
+            <Link href="https://pay.skyxnet.pro/checkout/cde6f1b9?model=modern" className="w-full">
+              <button className="w-full px-6 py-3 bg-gradient-to-r from-primary to-accent text-primary-foreground font-bold rounded-lg hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 cursor-pointer">
+                Buy Now
+              </button>
+            </Link>
+          </div>
+
+          {/* Double Units - $49 */}
+          <div className="flex flex-col items-center p-6 bg-card border-2 border-primary rounded-xl shadow-lg shadow-primary/30 transform scale-105">
+            <div className="bg-primary text-primary-foreground px-4 py-1 rounded-full text-sm font-bold mb-4">
+              POPULAR
+            </div>
+            <Image src="/images/2.png" alt="SkyConnect Mini - 2 Units" width={300} height={300} className="mb-6" />
+            <h3 className="text-2xl font-bold text-foreground mb-2">2 Units</h3>
+            <p className="text-4xl font-bold text-primary mb-6">$49</p>
+            <Link href="https://pay.skyxnet.pro/checkout/5a603f56?model=modern" className="w-full">
+              <button className="w-full px-6 py-3 bg-gradient-to-r from-primary to-accent text-primary-foreground font-bold rounded-lg hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 cursor-pointer">
+                Buy Now
+              </button>
+            </Link>
+          </div>
+
+          {/* Triple Units - $99 */}
+          <div className="flex flex-col items-center p-6 bg-card border-2 border-border rounded-xl hover:border-primary transition-all duration-300 hover:shadow-lg hover:shadow-primary/20">
+            <Image src="/images/3.png" alt="SkyConnect Mini - 3 Units" width={300} height={300} className="mb-6" />
+            <h3 className="text-2xl font-bold text-foreground mb-2">3 Units</h3>
+            <p className="text-4xl font-bold text-primary mb-6">$99</p>
+            <Link href="https://pay.skyxnet.pro/checkout/1c8ac1b3?model=modern" className="w-full">
+              <button className="w-full px-6 py-3 bg-gradient-to-r from-primary to-accent text-primary-foreground font-bold rounded-lg hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 cursor-pointer">
+                Buy Now
+              </button>
+            </Link>
+          </div>
         </div>
-        <Link href="https://secure.starnetx.pro/r/7B4t4a619Nq07516" className="inline-block cursor-pointer">
-          <button className="px-8 py-4 bg-gradient-to-r from-primary to-accent text-primary-foreground font-bold rounded-xl hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 leading-7 text-4xl">
-            Buy Now
-          </button>
-        </Link>
       </div>
     </section>
   )
